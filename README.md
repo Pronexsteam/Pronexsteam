@@ -10,7 +10,7 @@
 <p align="center">
 <picture><source media="(prefers-color-scheme: light)" srcset="art/title-light.svg"><img src="art/title-dark.svg" width="100%" alt="I direct AI. It ships."></picture>
 <br>
-Brains, beats and parcel lockers. Made in Batumi, Georgia.
+<b>AI engineer</b> from Batumi, Georgia. Brains, beats and parcel lockers.
 <br><br>
 </p>
 
